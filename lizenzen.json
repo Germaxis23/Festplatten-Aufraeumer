@@ -1,1 +1,8 @@
-{"format": 1, "keys": {}}
+{
+  "format": 1,
+  "hinweis": "Nur Pruefsummen - keine Schluessel, keine Namen.",
+  "keys": {
+    "8268695ea6657f9bb0a48abfc14849f9779c286321172c0fa8b9225019c221b0": "aktiv",
+    "a93b6def27f53e990f3339c8ae156180b60763596cbd8a4e0cc6432ac845bfd0": "aktiv"
+  }
+}
